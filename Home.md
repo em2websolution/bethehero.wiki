@@ -1,4 +1,5 @@
 Welcome to the bethehero wiki!
+O Be The Hero lida com duas vias específicas: Pessoas que precisam de ajuda e pessoas que querem ajudar. 
 
 Desenvolvimento de APP de ajuda a ORGs, criei a regra de negocio da aplicações,  Backend em Node.js e Express com banco de dados SQL Lite, escrito em javascript, toda estrutura de dados seguiu o padrao JSON. Autenticação de Usuário (Metodo HTTP) e Envio de e-mail e Mensagem via Whatsapp.
 
