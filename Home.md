@@ -6,6 +6,7 @@ Desenvolvimento de APP de ajuda a ORGs, criei a regra de negocio da aplicações
 O Front End foi feito em React Native + Expo com conceito Single Page Application, HTML 5 e CSS.
 
 Especificações Técnicas:
+
 Configuração de ambiente Node.js e NPM
 Configuração de Rotas e Nodemon
 Utilização do Insonia para teste de interação com o Banco de Dados
